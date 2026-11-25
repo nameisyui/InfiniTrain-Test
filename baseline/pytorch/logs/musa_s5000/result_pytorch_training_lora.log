@@ -1,0 +1,387 @@
+==========================================
+Running: gpt2_1_lora_fp32
+==========================================
+Running pytorch 2.11.0.post2+musa5.2.0
+using device: cuda
+total desired batch size: 256
+=> calculated gradient accumulation steps: 1
+loading weights from pretrained gpt: gpt2
+Applying LoRA with rank=8, alpha=16.0
+Target modules: c_attn,attn.c_proj,c_fc
+trainable params: 811,008 || all params: 125,250,816 || trainable%: 0.6475
+DataLoader: total number of tokens: 305,260 across 1 files
+step    1/10 | train loss 5.356193 | norm -1.0000 | lr 1.00e-04 | (10071.19 ms | 25 tok/s)
+step    2/10 | train loss 5.144067 | norm -1.0000 | lr 1.00e-04 | (62.66 ms | 4086 tok/s)
+step    3/10 | train loss 4.849658 | norm -1.0000 | lr 1.00e-04 | (80.76 ms | 3170 tok/s)
+step    4/10 | train loss 4.976914 | norm -1.0000 | lr 1.00e-04 | (80.56 ms | 3178 tok/s)
+step    5/10 | train loss 4.895226 | norm -1.0000 | lr 1.00e-04 | (80.04 ms | 3198 tok/s)
+step    6/10 | train loss 5.197283 | norm -1.0000 | lr 1.00e-04 | (80.11 ms | 3195 tok/s)
+step    7/10 | train loss 5.058883 | norm -1.0000 | lr 1.00e-04 | (80.18 ms | 3193 tok/s)
+step    8/10 | train loss 5.261094 | norm -1.0000 | lr 1.00e-04 | (86.62 ms | 2955 tok/s)
+step    9/10 | train loss 5.313289 | norm -1.0000 | lr 1.00e-04 | (82.57 ms | 3100 tok/s)
+step   10/10 | train loss 5.574003 | norm -1.0000 | lr 1.00e-04 | (79.91 ms | 3204 tok/s)
+final 9 iters Latency avg: 79.269ms
+final 9 iters Throughput avg: 3253 tok/s
+peak memory consumption: 855 MiB
+==========================================
+Running: gpt2_1_lora_bfloat16
+==========================================
+Running pytorch 2.11.0.post2+musa5.2.0
+using device: cuda
+total desired batch size: 256
+=> calculated gradient accumulation steps: 1
+loading weights from pretrained gpt: gpt2
+Applying LoRA with rank=8, alpha=16.0
+Target modules: c_attn,attn.c_proj,c_fc
+trainable params: 811,008 || all params: 125,250,816 || trainable%: 0.6475
+DataLoader: total number of tokens: 305,260 across 1 files
+step    1/10 | train loss 5.330824 | norm -1.0000 | lr 1.00e-04 | (10187.53 ms | 25 tok/s)
+step    2/10 | train loss 5.135090 | norm -1.0000 | lr 1.00e-04 | (66.27 ms | 3863 tok/s)
+step    3/10 | train loss 4.872881 | norm -1.0000 | lr 1.00e-04 | (64.12 ms | 3992 tok/s)
+step    4/10 | train loss 4.975311 | norm -1.0000 | lr 1.00e-04 | (66.25 ms | 3864 tok/s)
+step    5/10 | train loss 4.906280 | norm -1.0000 | lr 1.00e-04 | (66.17 ms | 3869 tok/s)
+step    6/10 | train loss 5.162064 | norm -1.0000 | lr 1.00e-04 | (66.32 ms | 3860 tok/s)
+step    7/10 | train loss 5.043046 | norm -1.0000 | lr 1.00e-04 | (66.21 ms | 3867 tok/s)
+step    8/10 | train loss 5.248261 | norm -1.0000 | lr 1.00e-04 | (66.50 ms | 3850 tok/s)
+step    9/10 | train loss 5.301208 | norm -1.0000 | lr 1.00e-04 | (80.51 ms | 3180 tok/s)
+step   10/10 | train loss 5.553209 | norm -1.0000 | lr 1.00e-04 | (110.68 ms | 2313 tok/s)
+final 9 iters Latency avg: 72.558ms
+final 9 iters Throughput avg: 3629 tok/s
+peak memory consumption: 1084 MiB
+==========================================
+Running: gpt2_2_lora_fp32
+==========================================
+Running pytorch 2.11.0.post2+musa5.2.0
+using device: cuda
+total desired batch size: 5120
+=> calculated gradient accumulation steps: 1
+loading weights from pretrained gpt: gpt2
+Applying LoRA with rank=8, alpha=16.0
+Target modules: c_attn,attn.c_proj,c_fc
+trainable params: 811,008 || all params: 125,250,816 || trainable%: 0.6475
+DataLoader: total number of tokens: 305,260 across 1 files
+step    1/10 | train loss 5.219540 | norm -1.0000 | lr 1.00e-04 | (10205.47 ms | 502 tok/s)
+step    2/10 | train loss 5.143061 | norm -1.0000 | lr 1.00e-04 | (224.20 ms | 22836 tok/s)
+step    3/10 | train loss 5.074571 | norm -1.0000 | lr 1.00e-04 | (218.73 ms | 23407 tok/s)
+step    4/10 | train loss 4.774466 | norm -1.0000 | lr 1.00e-04 | (220.68 ms | 23201 tok/s)
+step    5/10 | train loss 4.900536 | norm -1.0000 | lr 1.00e-04 | (221.82 ms | 23082 tok/s)
+step    6/10 | train loss 4.886498 | norm -1.0000 | lr 1.00e-04 | (223.83 ms | 22875 tok/s)
+step    7/10 | train loss 4.977890 | norm -1.0000 | lr 1.00e-04 | (224.79 ms | 22777 tok/s)
+step    8/10 | train loss 4.925544 | norm -1.0000 | lr 1.00e-04 | (224.29 ms | 22828 tok/s)
+step    9/10 | train loss 4.956977 | norm -1.0000 | lr 1.00e-04 | (223.88 ms | 22870 tok/s)
+step   10/10 | train loss 5.033264 | norm -1.0000 | lr 1.00e-04 | (224.10 ms | 22847 tok/s)
+final 9 iters Latency avg: 222.924ms
+final 9 iters Throughput avg: 22969 tok/s
+peak memory consumption: 7030 MiB
+==========================================
+Running: gpt2_2_lora_bfloat16
+==========================================
+Running pytorch 2.11.0.post2+musa5.2.0
+using device: cuda
+total desired batch size: 5120
+=> calculated gradient accumulation steps: 1
+loading weights from pretrained gpt: gpt2
+Applying LoRA with rank=8, alpha=16.0
+Target modules: c_attn,attn.c_proj,c_fc
+trainable params: 811,008 || all params: 125,250,816 || trainable%: 0.6475
+DataLoader: total number of tokens: 305,260 across 1 files
+step    1/10 | train loss 5.210256 | norm -1.0000 | lr 1.00e-04 | (10313.55 ms | 496 tok/s)
+step    2/10 | train loss 5.139951 | norm -1.0000 | lr 1.00e-04 | (79.38 ms | 64498 tok/s)
+step    3/10 | train loss 5.069608 | norm -1.0000 | lr 1.00e-04 | (82.32 ms | 62197 tok/s)
+step    4/10 | train loss 4.766213 | norm -1.0000 | lr 1.00e-04 | (98.44 ms | 52010 tok/s)
+step    5/10 | train loss 4.898431 | norm -1.0000 | lr 1.00e-04 | (73.34 ms | 69814 tok/s)
+step    6/10 | train loss 4.871473 | norm -1.0000 | lr 1.00e-04 | (74.44 ms | 68776 tok/s)
+step    7/10 | train loss 4.965217 | norm -1.0000 | lr 1.00e-04 | (75.44 ms | 67871 tok/s)
+step    8/10 | train loss 4.921686 | norm -1.0000 | lr 1.00e-04 | (75.27 ms | 68020 tok/s)
+step    9/10 | train loss 4.958903 | norm -1.0000 | lr 1.00e-04 | (75.12 ms | 68154 tok/s)
+step   10/10 | train loss 5.025005 | norm -1.0000 | lr 1.00e-04 | (75.57 ms | 67755 tok/s)
+final 9 iters Latency avg: 78.814ms
+final 9 iters Throughput avg: 65455 tok/s
+peak memory consumption: 6927 MiB
+==========================================
+Running: gpt2_3_lora_fp32 (8 GPUs)
+==========================================
+using device: cuda:1
+Running pytorch 2.11.0.post2+musa5.2.0
+using device: cuda:4
+using device: cuda:0
+total desired batch size: 5120
+=> calculated gradient accumulation steps: 1
+using device: cuda:6
+using device: cuda:3
+using device: cuda:2
+using device: cuda:7
+using device: cuda:5
+loading weights from pretrained gpt: gpt2
+loading weights from pretrained gpt: gpt2
+loading weights from pretrained gpt: gpt2
+loading weights from pretrained gpt: gpt2
+loading weights from pretrained gpt: gpt2
+loading weights from pretrained gpt: gpt2
+loading weights from pretrained gpt: gpt2
+loading weights from pretrained gpt: gpt2
+trainable params: 811,008 || all params: 125,250,816 || trainable%: 0.6475
+trainable params: 811,008 || all params: 125,250,816 || trainable%: 0.6475
+trainable params: 811,008 || all params: 125,250,816 || trainable%: 0.6475
+trainable params: 811,008 || all params: 125,250,816 || trainable%: 0.6475
+trainable params: 811,008 || all params: 125,250,816 || trainable%: 0.6475
+Applying LoRA with rank=8, alpha=16.0
+Target modules: c_attn,attn.c_proj,c_fc
+trainable params: 811,008 || all params: 125,250,816 || trainable%: 0.6475
+DataLoader: total number of tokens: 305,260 across 1 files
+trainable params: 811,008 || all params: 125,250,816 || trainable%: 0.6475
+trainable params: 811,008 || all params: 125,250,816 || trainable%: 0.6475
+step    1/10 | train loss 5.219545 | norm -1.0000 | lr 1.00e-04 | (7370.44 ms | 695 tok/s)
+step    2/10 | train loss 5.143058 | norm -1.0000 | lr 1.00e-04 | (104.36 ms | 49059 tok/s)
+step    3/10 | train loss 5.074568 | norm -1.0000 | lr 1.00e-04 | (91.86 ms | 55736 tok/s)
+step    4/10 | train loss 4.774463 | norm -1.0000 | lr 1.00e-04 | (90.38 ms | 56652 tok/s)
+step    5/10 | train loss 4.900539 | norm -1.0000 | lr 1.00e-04 | (93.32 ms | 54867 tok/s)
+step    6/10 | train loss 4.886502 | norm -1.0000 | lr 1.00e-04 | (98.15 ms | 52163 tok/s)
+step    7/10 | train loss 4.977885 | norm -1.0000 | lr 1.00e-04 | (93.47 ms | 54779 tok/s)
+step    8/10 | train loss 4.925538 | norm -1.0000 | lr 1.00e-04 | (107.54 ms | 47609 tok/s)
+step    9/10 | train loss 4.956983 | norm -1.0000 | lr 1.00e-04 | (105.30 ms | 48622 tok/s)
+step   10/10 | train loss 5.033271 | norm -1.0000 | lr 1.00e-04 | (106.25 ms | 48189 tok/s)
+final 9 iters Latency avg: 98.959ms
+final 9 iters Throughput avg: 51964 tok/s
+peak memory consumption: 1347 MiB
+==========================================
+Running: gpt2_3_lora_bfloat16 (8 GPUs)
+==========================================
+using device: cuda:5
+using device: cuda:2
+Running pytorch 2.11.0.post2+musa5.2.0
+using device: cuda:0
+total desired batch size: 5120
+=> calculated gradient accumulation steps: 1
+using device: cuda:4
+using device: cuda:3
+using device: cuda:1
+using device: cuda:6
+using device: cuda:7
+loading weights from pretrained gpt: gpt2
+loading weights from pretrained gpt: gpt2
+loading weights from pretrained gpt: gpt2
+loading weights from pretrained gpt: gpt2
+loading weights from pretrained gpt: gpt2
+loading weights from pretrained gpt: gpt2
+loading weights from pretrained gpt: gpt2
+loading weights from pretrained gpt: gpt2
+trainable params: 811,008 || all params: 125,250,816 || trainable%: 0.6475
+trainable params: 811,008 || all params: 125,250,816 || trainable%: 0.6475
+trainable params: 811,008 || all params: 125,250,816 || trainable%: 0.6475
+trainable params: 811,008 || all params: 125,250,816 || trainable%: 0.6475
+trainable params: 811,008 || all params: 125,250,816 || trainable%: 0.6475
+Applying LoRA with rank=8, alpha=16.0
+Target modules: c_attn,attn.c_proj,c_fc
+trainable params: 811,008 || all params: 125,250,816 || trainable%: 0.6475
+trainable params: 811,008 || all params: 125,250,816 || trainable%: 0.6475
+DataLoader: total number of tokens: 305,260 across 1 files
+trainable params: 811,008 || all params: 125,250,816 || trainable%: 0.6475
+step    1/10 | train loss 5.210257 | norm -1.0000 | lr 1.00e-04 | (7514.25 ms | 681 tok/s)
+step    2/10 | train loss 5.139951 | norm -1.0000 | lr 1.00e-04 | (115.14 ms | 44469 tok/s)
+step    3/10 | train loss 5.069608 | norm -1.0000 | lr 1.00e-04 | (103.70 ms | 49371 tok/s)
+step    4/10 | train loss 4.766224 | norm -1.0000 | lr 1.00e-04 | (125.56 ms | 40778 tok/s)
+step    5/10 | train loss 4.898432 | norm -1.0000 | lr 1.00e-04 | (97.78 ms | 52365 tok/s)
+step    6/10 | train loss 4.871530 | norm -1.0000 | lr 1.00e-04 | (113.01 ms | 45305 tok/s)
+step    7/10 | train loss 4.964945 | norm -1.0000 | lr 1.00e-04 | (118.07 ms | 43364 tok/s)
+step    8/10 | train loss 4.921481 | norm -1.0000 | lr 1.00e-04 | (115.17 ms | 44456 tok/s)
+step    9/10 | train loss 4.959148 | norm -1.0000 | lr 1.00e-04 | (133.43 ms | 38373 tok/s)
+step   10/10 | train loss 5.024984 | norm -1.0000 | lr 1.00e-04 | (115.50 ms | 44329 tok/s)
+final 9 iters Latency avg: 115.262ms
+final 9 iters Throughput avg: 44757 tok/s
+peak memory consumption: 1557 MiB
+==========================================
+Running: llama3_1_lora_fp32
+==========================================
+Running pytorch 2.11.0.post2+musa5.2.0
+using device: cuda
+total desired batch size: 256
+=> calculated gradient accumulation steps: 1
+write tokenizer from huggingface: wrote llama3_tokenizer.bin with 128256 tokens.
+Applying LoRA with rank=8, alpha=16.0
+Target modules: c_attn,attn.c_proj,c_fc
+trainable params: 3,538,944 || all params: 1,502,021,632 || trainable%: 0.2356
+DataLoader: total number of tokens: 276,224 across 1 files
+step    1/10 | train loss 4.899451 | norm -1.0000 | lr 1.00e-05 | (14160.92 ms | 18 tok/s)
+step    2/10 | train loss 4.865901 | norm -1.0000 | lr 1.00e-05 | (155.81 ms | 1643 tok/s)
+step    3/10 | train loss 4.765755 | norm -1.0000 | lr 1.00e-05 | (162.30 ms | 1577 tok/s)
+step    4/10 | train loss 5.004899 | norm -1.0000 | lr 1.00e-05 | (161.84 ms | 1582 tok/s)
+step    5/10 | train loss 4.915275 | norm -1.0000 | lr 1.00e-05 | (161.57 ms | 1584 tok/s)
+step    6/10 | train loss 4.964407 | norm -1.0000 | lr 1.00e-05 | (157.01 ms | 1630 tok/s)
+step    7/10 | train loss 4.874987 | norm -1.0000 | lr 1.00e-05 | (155.34 ms | 1648 tok/s)
+step    8/10 | train loss 4.790318 | norm -1.0000 | lr 1.00e-05 | (154.38 ms | 1658 tok/s)
+step    9/10 | train loss 4.691588 | norm -1.0000 | lr 1.00e-05 | (156.51 ms | 1636 tok/s)
+step   10/10 | train loss 4.315438 | norm -1.0000 | lr 1.00e-05 | (160.28 ms | 1597 tok/s)
+final 9 iters Latency avg: 158.337ms
+final 9 iters Throughput avg: 1617 tok/s
+peak memory consumption: 6693 MiB
+==========================================
+Running: llama3_1_lora_bfloat16
+==========================================
+Running pytorch 2.11.0.post2+musa5.2.0
+using device: cuda
+total desired batch size: 256
+=> calculated gradient accumulation steps: 1
+write tokenizer from huggingface: wrote llama3_tokenizer.bin with 128256 tokens.
+Applying LoRA with rank=8, alpha=16.0
+Target modules: c_attn,attn.c_proj,c_fc
+trainable params: 3,538,944 || all params: 1,502,021,632 || trainable%: 0.2356
+DataLoader: total number of tokens: 276,224 across 1 files
+step    1/10 | train loss 4.896268 | norm -1.0000 | lr 1.00e-05 | (14142.41 ms | 18 tok/s)
+step    2/10 | train loss 4.871204 | norm -1.0000 | lr 1.00e-05 | (208.32 ms | 1229 tok/s)
+step    3/10 | train loss 4.771887 | norm -1.0000 | lr 1.00e-05 | (191.53 ms | 1337 tok/s)
+step    4/10 | train loss 5.014913 | norm -1.0000 | lr 1.00e-05 | (173.45 ms | 1476 tok/s)
+step    5/10 | train loss 4.930829 | norm -1.0000 | lr 1.00e-05 | (171.73 ms | 1491 tok/s)
+step    6/10 | train loss 4.979985 | norm -1.0000 | lr 1.00e-05 | (166.48 ms | 1538 tok/s)
+step    7/10 | train loss 4.889950 | norm -1.0000 | lr 1.00e-05 | (174.53 ms | 1467 tok/s)
+step    8/10 | train loss 4.811157 | norm -1.0000 | lr 1.00e-05 | (196.53 ms | 1303 tok/s)
+step    9/10 | train loss 4.711303 | norm -1.0000 | lr 1.00e-05 | (212.95 ms | 1202 tok/s)
+step   10/10 | train loss 4.326764 | norm -1.0000 | lr 1.00e-05 | (168.54 ms | 1519 tok/s)
+final 9 iters Latency avg: 184.895ms
+final 9 iters Throughput avg: 1396 tok/s
+peak memory consumption: 8766 MiB
+==========================================
+Running: llama3_2_lora_fp32
+==========================================
+Running pytorch 2.11.0.post2+musa5.2.0
+using device: cuda
+total desired batch size: 5120
+=> calculated gradient accumulation steps: 1
+write tokenizer from huggingface: wrote llama3_tokenizer.bin with 128256 tokens.
+Applying LoRA with rank=8, alpha=16.0
+Target modules: c_attn,attn.c_proj,c_fc
+trainable params: 3,538,944 || all params: 1,502,021,632 || trainable%: 0.2356
+DataLoader: total number of tokens: 276,224 across 1 files
+step    1/10 | train loss 4.726654 | norm -1.0000 | lr 1.00e-05 | (14825.35 ms | 345 tok/s)
+step    2/10 | train loss 4.577328 | norm -1.0000 | lr 1.00e-05 | (1415.77 ms | 3616 tok/s)
+step    3/10 | train loss 4.215153 | norm -1.0000 | lr 1.00e-05 | (1403.25 ms | 3649 tok/s)
+step    4/10 | train loss 4.372508 | norm -1.0000 | lr 1.00e-05 | (1413.93 ms | 3621 tok/s)
+step    5/10 | train loss 4.409038 | norm -1.0000 | lr 1.00e-05 | (1398.95 ms | 3660 tok/s)
+step    6/10 | train loss 4.439446 | norm -1.0000 | lr 1.00e-05 | (1402.33 ms | 3651 tok/s)
+step    7/10 | train loss 4.501040 | norm -1.0000 | lr 1.00e-05 | (1390.54 ms | 3682 tok/s)
+step    8/10 | train loss 4.397486 | norm -1.0000 | lr 1.00e-05 | (1397.61 ms | 3663 tok/s)
+step    9/10 | train loss 4.416080 | norm -1.0000 | lr 1.00e-05 | (1374.36 ms | 3725 tok/s)
+step   10/10 | train loss 4.370756 | norm -1.0000 | lr 1.00e-05 | (1387.84 ms | 3689 tok/s)
+final 9 iters Latency avg: 1398.288ms
+final 9 iters Throughput avg: 3662 tok/s
+peak memory consumption: 24220 MiB
+==========================================
+Running: llama3_2_lora_bfloat16
+==========================================
+Running pytorch 2.11.0.post2+musa5.2.0
+using device: cuda
+total desired batch size: 5120
+=> calculated gradient accumulation steps: 1
+write tokenizer from huggingface: wrote llama3_tokenizer.bin with 128256 tokens.
+Applying LoRA with rank=8, alpha=16.0
+Target modules: c_attn,attn.c_proj,c_fc
+trainable params: 3,538,944 || all params: 1,502,021,632 || trainable%: 0.2356
+DataLoader: total number of tokens: 276,224 across 1 files
+step    1/10 | train loss 4.727200 | norm -1.0000 | lr 1.00e-05 | (13869.09 ms | 369 tok/s)
+step    2/10 | train loss 4.580920 | norm -1.0000 | lr 1.00e-05 | (276.46 ms | 18520 tok/s)
+step    3/10 | train loss 4.220969 | norm -1.0000 | lr 1.00e-05 | (278.96 ms | 18354 tok/s)
+step    4/10 | train loss 4.379616 | norm -1.0000 | lr 1.00e-05 | (278.81 ms | 18364 tok/s)
+step    5/10 | train loss 4.418195 | norm -1.0000 | lr 1.00e-05 | (276.10 ms | 18544 tok/s)
+step    6/10 | train loss 4.452539 | norm -1.0000 | lr 1.00e-05 | (275.94 ms | 18555 tok/s)
+step    7/10 | train loss 4.518505 | norm -1.0000 | lr 1.00e-05 | (278.45 ms | 18387 tok/s)
+step    8/10 | train loss 4.413707 | norm -1.0000 | lr 1.00e-05 | (277.35 ms | 18461 tok/s)
+step    9/10 | train loss 4.432441 | norm -1.0000 | lr 1.00e-05 | (276.79 ms | 18498 tok/s)
+step   10/10 | train loss 4.388730 | norm -1.0000 | lr 1.00e-05 | (274.34 ms | 18663 tok/s)
+final 9 iters Latency avg: 277.022ms
+final 9 iters Throughput avg: 18483 tok/s
+peak memory consumption: 21129 MiB
+==========================================
+Running: llama3_3_lora_fp32 (8 GPUs)
+==========================================
+using device: cuda:7
+using device: cuda:4
+using device: cuda:6
+using device: cuda:1
+Running pytorch 2.11.0.post2+musa5.2.0
+using device: cuda:3
+using device: cuda:5
+using device: cuda:0
+total desired batch size: 5120
+=> calculated gradient accumulation steps: 1
+using device: cuda:2
+write tokenizer from huggingface: wrote llama3_tokenizer.bin with 128256 tokens.
+write tokenizer from huggingface: wrote llama3_tokenizer.bin with 128256 tokens.
+trainable params: 3,538,944 || all params: 1,502,021,632 || trainable%: 0.2356
+trainable params: 3,538,944 || all params: 1,502,021,632 || trainable%: 0.2356
+write tokenizer from huggingface: wrote llama3_tokenizer.bin with 128256 tokens.
+write tokenizer from huggingface: wrote llama3_tokenizer.bin with 128256 tokens.
+Applying LoRA with rank=8, alpha=16.0
+Target modules: c_attn,attn.c_proj,c_fc
+write tokenizer from huggingface: wrote llama3_tokenizer.bin with 128256 tokens.
+trainable params: 3,538,944 || all params: 1,502,021,632 || trainable%: 0.2356
+trainable params: 3,538,944 || all params: 1,502,021,632 || trainable%: 0.2356
+DataLoader: total number of tokens: 276,224 across 1 files
+write tokenizer from huggingface: wrote llama3_tokenizer.bin with 128256 tokens.
+trainable params: 3,538,944 || all params: 1,502,021,632 || trainable%: 0.2356
+trainable params: 3,538,944 || all params: 1,502,021,632 || trainable%: 0.2356
+write tokenizer from huggingface: wrote llama3_tokenizer.bin with 128256 tokens.
+trainable params: 3,538,944 || all params: 1,502,021,632 || trainable%: 0.2356
+write tokenizer from huggingface: wrote llama3_tokenizer.bin with 128256 tokens.
+trainable params: 3,538,944 || all params: 1,502,021,632 || trainable%: 0.2356
+step    1/10 | train loss 4.726651 | norm -1.0000 | lr 1.00e-05 | (15149.04 ms | 338 tok/s)
+step    2/10 | train loss 4.577327 | norm -1.0000 | lr 1.00e-05 | (258.90 ms | 19776 tok/s)
+step    3/10 | train loss 4.215147 | norm -1.0000 | lr 1.00e-05 | (253.94 ms | 20162 tok/s)
+step    4/10 | train loss 4.372514 | norm -1.0000 | lr 1.00e-05 | (255.07 ms | 20073 tok/s)
+step    5/10 | train loss 4.409031 | norm -1.0000 | lr 1.00e-05 | (258.92 ms | 19775 tok/s)
+step    6/10 | train loss 4.439445 | norm -1.0000 | lr 1.00e-05 | (254.29 ms | 20134 tok/s)
+step    7/10 | train loss 4.501044 | norm -1.0000 | lr 1.00e-05 | (255.52 ms | 20037 tok/s)
+step    8/10 | train loss 4.397492 | norm -1.0000 | lr 1.00e-05 | (255.85 ms | 20011 tok/s)
+step    9/10 | train loss 4.416073 | norm -1.0000 | lr 1.00e-05 | (253.04 ms | 20234 tok/s)
+step   10/10 | train loss 4.370761 | norm -1.0000 | lr 1.00e-05 | (253.94 ms | 20163 tok/s)
+final 9 iters Latency avg: 255.497ms
+final 9 iters Throughput avg: 20041 tok/s
+peak memory consumption: 8082 MiB
+==========================================
+Running: llama3_3_lora_bfloat16 (8 GPUs)
+==========================================
+using device: cuda:6
+using device: cuda:3
+using device: cuda:5
+using device: cuda:1
+using device: cuda:4
+Running pytorch 2.11.0.post2+musa5.2.0
+using device: cuda:0
+total desired batch size: 5120
+=> calculated gradient accumulation steps: 1
+using device: cuda:7
+using device: cuda:2
+write tokenizer from huggingface: wrote llama3_tokenizer.bin with 128256 tokens.
+trainable params: 3,538,944 || all params: 1,502,021,632 || trainable%: 0.2356
+write tokenizer from huggingface: wrote llama3_tokenizer.bin with 128256 tokens.
+trainable params: 3,538,944 || all params: 1,502,021,632 || trainable%: 0.2356
+write tokenizer from huggingface: wrote llama3_tokenizer.bin with 128256 tokens.
+write tokenizer from huggingface: wrote llama3_tokenizer.bin with 128256 tokens.
+trainable params: 3,538,944 || all params: 1,502,021,632 || trainable%: 0.2356
+trainable params: 3,538,944 || all params: 1,502,021,632 || trainable%: 0.2356
+write tokenizer from huggingface: wrote llama3_tokenizer.bin with 128256 tokens.
+trainable params: 3,538,944 || all params: 1,502,021,632 || trainable%: 0.2356
+write tokenizer from huggingface: wrote llama3_tokenizer.bin with 128256 tokens.
+Applying LoRA with rank=8, alpha=16.0
+Target modules: c_attn,attn.c_proj,c_fc
+write tokenizer from huggingface: wrote llama3_tokenizer.bin with 128256 tokens.
+trainable params: 3,538,944 || all params: 1,502,021,632 || trainable%: 0.2356
+DataLoader: total number of tokens: 276,224 across 1 files
+trainable params: 3,538,944 || all params: 1,502,021,632 || trainable%: 0.2356
+write tokenizer from huggingface: wrote llama3_tokenizer.bin with 128256 tokens.
+trainable params: 3,538,944 || all params: 1,502,021,632 || trainable%: 0.2356
+step    1/10 | train loss 4.727195 | norm -1.0000 | lr 1.00e-05 | (14213.93 ms | 360 tok/s)
+step    2/10 | train loss 4.581637 | norm -1.0000 | lr 1.00e-05 | (228.15 ms | 22441 tok/s)
+step    3/10 | train loss 4.220539 | norm -1.0000 | lr 1.00e-05 | (197.24 ms | 25958 tok/s)
+step    4/10 | train loss 4.380002 | norm -1.0000 | lr 1.00e-05 | (203.76 ms | 25127 tok/s)
+step    5/10 | train loss 4.419435 | norm -1.0000 | lr 1.00e-05 | (194.10 ms | 26378 tok/s)
+step    6/10 | train loss 4.453004 | norm -1.0000 | lr 1.00e-05 | (200.99 ms | 25474 tok/s)
+step    7/10 | train loss 4.517987 | norm -1.0000 | lr 1.00e-05 | (187.99 ms | 27235 tok/s)
+step    8/10 | train loss 4.413677 | norm -1.0000 | lr 1.00e-05 | (193.77 ms | 26423 tok/s)
+step    9/10 | train loss 4.431948 | norm -1.0000 | lr 1.00e-05 | (182.81 ms | 28008 tok/s)
+step   10/10 | train loss 4.387990 | norm -1.0000 | lr 1.00e-05 | (186.17 ms | 27502 tok/s)
+final 9 iters Latency avg: 197.221ms
+final 9 iters Throughput avg: 26061 tok/s
+peak memory consumption: 9760 MiB
+==========================================
+All LoRA training jobs finished.
+==========================================

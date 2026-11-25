@@ -1,0 +1,56 @@
+==============================================
+Running: mixtral_1 (float32)
+==============================================
+step    1/10 | train loss 11.946556 | norm -1.0000 | lr 1.00e-04 | (12689.82 ms | 20 tok/s)
+step    2/10 | train loss 11.686928 | norm -1.0000 | lr 1.00e-04 | (605.72 ms | 423 tok/s)
+step    3/10 | train loss 11.514303 | norm -1.0000 | lr 1.00e-04 | (572.72 ms | 447 tok/s)
+step    4/10 | train loss 11.273058 | norm -1.0000 | lr 1.00e-04 | (568.49 ms | 450 tok/s)
+step    5/10 | train loss 11.135546 | norm -1.0000 | lr 1.00e-04 | (579.22 ms | 442 tok/s)
+step    6/10 | train loss 11.021800 | norm -1.0000 | lr 1.00e-04 | (578.45 ms | 443 tok/s)
+step    7/10 | train loss 11.153429 | norm -1.0000 | lr 1.00e-04 | (568.11 ms | 451 tok/s)
+step    8/10 | train loss 10.770766 | norm -1.0000 | lr 1.00e-04 | (566.38 ms | 452 tok/s)
+step    9/10 | train loss 10.627542 | norm -1.0000 | lr 1.00e-04 | (568.78 ms | 450 tok/s)
+step   10/10 | train loss 11.171809 | norm -1.0000 | lr 1.00e-04 | (565.16 ms | 453 tok/s)
+final 9 iters avg: 574.781ms
+==============================================
+Running: mixtral_1_bfloat16 (bfloat16)
+==============================================
+step    1/10 | train loss 11.944824 | norm -1.0000 | lr 1.00e-04 | (13326.53 ms | 19 tok/s)
+step    2/10 | train loss 11.687500 | norm -1.0000 | lr 1.00e-04 | (831.77 ms | 308 tok/s)
+step    3/10 | train loss 11.511597 | norm -1.0000 | lr 1.00e-04 | (829.05 ms | 309 tok/s)
+step    4/10 | train loss 11.273315 | norm -1.0000 | lr 1.00e-04 | (805.46 ms | 318 tok/s)
+step    5/10 | train loss 11.134033 | norm -1.0000 | lr 1.00e-04 | (826.43 ms | 310 tok/s)
+step    6/10 | train loss 11.022705 | norm -1.0000 | lr 1.00e-04 | (806.35 ms | 317 tok/s)
+step    7/10 | train loss 11.155579 | norm -1.0000 | lr 1.00e-04 | (819.19 ms | 313 tok/s)
+step    8/10 | train loss 10.770752 | norm -1.0000 | lr 1.00e-04 | (846.68 ms | 302 tok/s)
+step    9/10 | train loss 10.626892 | norm -1.0000 | lr 1.00e-04 | (855.67 ms | 299 tok/s)
+step   10/10 | train loss 11.171021 | norm -1.0000 | lr 1.00e-04 | (854.93 ms | 299 tok/s)
+final 9 iters avg: 830.613ms
+==============================================
+Running: mixtral_2 (float32)
+==============================================
+step    1/10 | train loss 11.921933 | norm -1.0000 | lr 1.00e-04 | (15370.00 ms | 333 tok/s)
+step    2/10 | train loss 11.714829 | norm -1.0000 | lr 1.00e-04 | (955.89 ms | 5356 tok/s)
+step    3/10 | train loss 11.616442 | norm -1.0000 | lr 1.00e-04 | (929.46 ms | 5509 tok/s)
+step    4/10 | train loss 11.415076 | norm -1.0000 | lr 1.00e-04 | (935.07 ms | 5476 tok/s)
+step    5/10 | train loss 11.129578 | norm -1.0000 | lr 1.00e-04 | (898.96 ms | 5695 tok/s)
+step    6/10 | train loss 10.934990 | norm -1.0000 | lr 1.00e-04 | (904.28 ms | 5662 tok/s)
+step    7/10 | train loss 10.709064 | norm -1.0000 | lr 1.00e-04 | (900.38 ms | 5686 tok/s)
+step    8/10 | train loss 10.727538 | norm -1.0000 | lr 1.00e-04 | (922.03 ms | 5553 tok/s)
+step    9/10 | train loss 10.696031 | norm -1.0000 | lr 1.00e-04 | (900.62 ms | 5685 tok/s)
+step   10/10 | train loss 10.541431 | norm -1.0000 | lr 1.00e-04 | (894.68 ms | 5723 tok/s)
+final 9 iters avg: 915.708ms
+==============================================
+Running: mixtral_2_bfloat16 (bfloat16)
+==============================================
+step    1/10 | train loss 11.921582 | norm -1.0000 | lr 1.00e-04 | (12815.46 ms | 400 tok/s)
+step    2/10 | train loss 11.714478 | norm -1.0000 | lr 1.00e-04 | (806.09 ms | 6352 tok/s)
+step    3/10 | train loss 11.616394 | norm -1.0000 | lr 1.00e-04 | (770.85 ms | 6642 tok/s)
+step    4/10 | train loss 11.415210 | norm -1.0000 | lr 1.00e-04 | (760.35 ms | 6734 tok/s)
+step    5/10 | train loss 11.129676 | norm -1.0000 | lr 1.00e-04 | (751.74 ms | 6811 tok/s)
+step    6/10 | train loss 10.935559 | norm -1.0000 | lr 1.00e-04 | (750.26 ms | 6824 tok/s)
+step    7/10 | train loss 10.709351 | norm -1.0000 | lr 1.00e-04 | (776.33 ms | 6595 tok/s)
+step    8/10 | train loss 10.727759 | norm -1.0000 | lr 1.00e-04 | (781.18 ms | 6554 tok/s)
+step    9/10 | train loss 10.696329 | norm -1.0000 | lr 1.00e-04 | (777.23 ms | 6588 tok/s)
+step   10/10 | train loss 10.541573 | norm -1.0000 | lr 1.00e-04 | (786.49 ms | 6510 tok/s)
+final 9 iters avg: 773.391ms

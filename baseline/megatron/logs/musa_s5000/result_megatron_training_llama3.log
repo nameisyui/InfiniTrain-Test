@@ -1,0 +1,84 @@
+==============================================
+Running: llama3_1 (float32)
+==============================================
+InfiniTrain-Test commit: 19887d4f5378b15641675bee789c5d3912fdadad
+Megatron-LM commit: ba7b5ebce12af60627a80985792a1449ce45f46c
+Framework: Megatron-LM
+Model: llama3
+Config: GPUs=1 DP=1 TP=1 PP=1 SP=0 VPP=1 transformer_impl=local dtype=float32 micro_batch=4 global_batch=4 seq=64 steps=10 lr=1e-5
+step    1/10 | train loss 4.899450 | (10398.99 ms | 25 tok/s)
+step    2/10 | train loss 4.086975 | (336.62 ms | 761 tok/s)
+step    3/10 | train loss 3.873842 | (330.43 ms | 775 tok/s)
+step    4/10 | train loss 3.917601 | (329.61 ms | 777 tok/s)
+step    5/10 | train loss 3.868793 | (332.88 ms | 769 tok/s)
+step    6/10 | train loss 3.945772 | (335.07 ms | 764 tok/s)
+step    7/10 | train loss 4.028090 | (329.87 ms | 776 tok/s)
+step    8/10 | train loss 3.513990 | (330.93 ms | 774 tok/s)
+step    9/10 | train loss 3.602803 | (330.30 ms | 775 tok/s)
+step   10/10 | train loss 3.716956 | (338.97 ms | 755 tok/s)
+final 9 iters Latency avg: 332.743ms
+final 9 iters Throughput avg: 769 tok/s
+peak memory consumption: 28583 MiB
+==============================================
+Running: llama3_1_bfloat16 (bfloat16)
+==============================================
+InfiniTrain-Test commit: 19887d4f5378b15641675bee789c5d3912fdadad
+Megatron-LM commit: ba7b5ebce12af60627a80985792a1449ce45f46c
+Framework: Megatron-LM
+Model: llama3
+Config: GPUs=1 DP=1 TP=1 PP=1 SP=0 VPP=1 transformer_impl=local dtype=autocast_bfloat16 micro_batch=4 global_batch=4 seq=64 steps=10 lr=1e-5
+step    1/10 | train loss 4.898391 | (11029.08 ms | 23 tok/s)
+step    2/10 | train loss 4.545892 | (311.13 ms | 823 tok/s)
+step    3/10 | train loss 4.142341 | (349.36 ms | 733 tok/s)
+step    4/10 | train loss 4.326993 | (337.45 ms | 759 tok/s)
+step    5/10 | train loss 3.971920 | (306.59 ms | 835 tok/s)
+step    6/10 | train loss 3.996146 | (333.76 ms | 767 tok/s)
+step    7/10 | train loss 4.030305 | (310.90 ms | 823 tok/s)
+step    8/10 | train loss 3.494484 | (314.00 ms | 815 tok/s)
+step    9/10 | train loss 3.619278 | (314.82 ms | 813 tok/s)
+step   10/10 | train loss 3.709827 | (312.48 ms | 819 tok/s)
+final 9 iters Latency avg: 321.163ms
+final 9 iters Throughput avg: 799 tok/s
+peak memory consumption: 28582 MiB
+==============================================
+Running: llama3_2 (float32)
+==============================================
+InfiniTrain-Test commit: 19887d4f5378b15641675bee789c5d3912fdadad
+Megatron-LM commit: ba7b5ebce12af60627a80985792a1449ce45f46c
+Framework: Megatron-LM
+Model: llama3
+Config: GPUs=1 DP=1 TP=1 PP=1 SP=0 VPP=1 transformer_impl=local dtype=float32 micro_batch=80 global_batch=80 seq=64 steps=10 lr=1e-5
+step    1/10 | train loss 4.726650 | (10608.54 ms | 483 tok/s)
+step    2/10 | train loss 4.117630 | (2024.54 ms | 2529 tok/s)
+step    3/10 | train loss 3.613332 | (2016.93 ms | 2539 tok/s)
+step    4/10 | train loss 3.654256 | (1989.32 ms | 2574 tok/s)
+step    5/10 | train loss 3.519656 | (2015.54 ms | 2540 tok/s)
+step    6/10 | train loss 3.483835 | (2006.09 ms | 2552 tok/s)
+step    7/10 | train loss 3.432076 | (1989.81 ms | 2573 tok/s)
+step    8/10 | train loss 3.572589 | (2004.56 ms | 2554 tok/s)
+step    9/10 | train loss 3.578060 | (2002.30 ms | 2557 tok/s)
+step   10/10 | train loss 3.383971 | (1996.07 ms | 2565 tok/s)
+final 9 iters Latency avg: 2005.018ms
+final 9 iters Throughput avg: 2554 tok/s
+peak memory consumption: 45095 MiB
+==============================================
+Running: llama3_2_bfloat16 (bfloat16)
+==============================================
+InfiniTrain-Test commit: 19887d4f5378b15641675bee789c5d3912fdadad
+Megatron-LM commit: ba7b5ebce12af60627a80985792a1449ce45f46c
+Framework: Megatron-LM
+Model: llama3
+Config: GPUs=1 DP=1 TP=1 PP=1 SP=0 VPP=1 transformer_impl=local dtype=autocast_bfloat16 micro_batch=80 global_batch=80 seq=64 steps=10 lr=1e-5
+step    1/10 | train loss 4.725923 | (11659.39 ms | 439 tok/s)
+step    2/10 | train loss 4.376055 | (499.77 ms | 10245 tok/s)
+step    3/10 | train loss 3.781949 | (501.37 ms | 10212 tok/s)
+step    4/10 | train loss 3.849464 | (492.60 ms | 10394 tok/s)
+step    5/10 | train loss 3.562815 | (492.80 ms | 10390 tok/s)
+step    6/10 | train loss 3.512062 | (490.78 ms | 10432 tok/s)
+step    7/10 | train loss 3.465026 | (491.93 ms | 10408 tok/s)
+step    8/10 | train loss 3.591605 | (502.75 ms | 10184 tok/s)
+step    9/10 | train loss 3.606046 | (499.24 ms | 10256 tok/s)
+step   10/10 | train loss 3.409604 | (504.89 ms | 10141 tok/s)
+final 9 iters Latency avg: 497.349ms
+final 9 iters Throughput avg: 10296 tok/s
+peak memory consumption: 37925 MiB
